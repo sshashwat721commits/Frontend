@@ -1,0 +1,6 @@
+{
+  "name": "CrowdFAQ",
+  "description": "CrowdFAQ is a crowdsourced FAQ and community Q&A portal with AI-powered answers, semantic deduplication, and gamified reputation badges.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
